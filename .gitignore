@@ -1,0 +1,31 @@
+# Maven
+target/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Java
+*.class
+
+# Test Reports
+test-output/
+reports/
+
+# Screenshots
+screenshots/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+
+# IntelliJ (if opened later)
+.idea/
+*.iml
